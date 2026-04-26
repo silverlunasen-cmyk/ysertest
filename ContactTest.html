@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link rel="stylesheet" href="mystyles.css">
+
+
+<title>Contact</title>
+</head>
+<body>
+
+
+<div id="Container">
+
+	<script>
+	
+		function Sent()
+		{
+		
+		<!-- Code found on: https://www.w3schools.com/js/js_popup.asp & https://www.w3schools.com/js/js_output.asp-->
+		
+		name = (document.getElementById("getName").value);<!--- This allows the name to be read in from the getName box later down the code (line 45-47)
+		
+		mail = (document.getElementById("getMail").value);
+
+		phone = (document.getElementById("getTelephone").value);
+			
+		message = (document.getElementById("message").value);
+		
+		(confirm("Are you sure you want to send this?"))
+		<!-- This confirms if you want to send your message beforehand -->
+		
+		<!-- the exclamation mark is not, meaning if the name is not empty -->
+		if(message == "" && name !== "")
+		{
+		
+			window.alert("Please enter your message!");
+		
+		}
+		
+		
+		if(name == "" && message !== "")
+		{
+		
+			window.alert("Please enter your name!");
+		
+		}
+		if(name !== "" && message !== "" && mail == "" && phone == "")
+		{
+		
+			window.alert("Please enter your phone number or your email address, so I can get in contact with you!");
+		
+		}
+		<!-- IF everything is left empty -->
+		if(name == "" && message == "" && mail == "" && phone == "")
+		{
+		
+			window.alert("Don't leave the box blank please.");
+		
+		}
+		if(mail !=="" && phone !== "")
+		{
+			window.alert("You only need one or the other, not both!");
+		}
+		<!-- This is if nothing is left empty. -->
+		if(name !=="" && message !=="" && mail !=="" || name !=="" && message !=="" && phone !=="") 
+		{
+		
+			window.alert("Thank you for submitting your message " + name + ", you will receive a response soon!");
+		
+		}
+		
+		}
+	
+	</script>
+
+	<div id="MainNav">	
+
+	<font size="4"><a href="Home.html">  Home</a> |
+	<a href="ProjectZoo.html">   Project Zoo</a> |
+	<a href="WereRabbit.html">   Curse of the Were Rabbit</a> |
+	<a href="GrandAdventures.html">   Wallace & Gromit's Grand Adventures </a> |
+	<a href="ContactTest.html">   Contact Me</a></font> 
+	
+	</div> 
+	
+	
+	<div id="MainContent">
+	
+		<h1>Contact me</h1>
+	<p> You can contact me by filling out the form below:
+		<form>
+		<!-- Form makes it so you can enter information into the file. -->
+		<table border="0" cellpadding="5"
+		cellspacing="5">
+		<!-- I used a table to make it look neater. -->
+		<tr><!-- Table Row --!>
+			<td>Name:</td><!-- Table Data, what is stored in the table--!>
+			<td><input type="text" id="getName" name="name"></td>
+		
+		</tr>
+		<tr>
+			<td>Phone Number (Please enter a number!)</td>
+			<td><input type="text" id="getTelephone" maxlength="10"></td>
+		</td>
+		<tr>
+			<td>Email (You only need a phone number OR an email, not both)</td>
+			<td><input type="text" id="getMail" name="mail"></td>
+		</td>
+		
+	
+	
+	</tr><!-- TR is table rows, used to make them uniform -->
+		<tr>
+			<td>Message:</td>
+			<td>
+		<textarea id="message" name
+		="message" rows="5" cols=
+		"50"></textarea>
+		</tr>
+		
+		<tr>
+		<td>&nbsp;</td>
+		<td><button onclick="Sent()">Submit</button></td> 
+		<!-- https://www.w3schools.com/jsref/event_onclick.asp -->
+		
+		
+		</table>
+		
+	</form>
+
+		
+	</div> 
+	
+<div id="Footer">
+
+
+	</div> 
+
+
+</div> 
+</body>
+</html>

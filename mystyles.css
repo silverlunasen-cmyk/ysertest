@@ -1,0 +1,49 @@
+body {
+background-image:url("images/background.jpg");
+background-attachment:fixed;
+background-size:cover; 
+}
+
+h1,h2,h3{
+color: #2e3291;
+font-family:Calibri;
+}
+
+
+
+#Container {
+background-color:#118528;
+width:1000px;
+border:2px solid black;
+margin:0px auto;
+}
+
+#MainNav {
+background-color:#245391;
+padding:20px;
+margin:10px 0px 10px 0px;
+}
+
+#MainNav a:link    {color:#D98B32;
+text-decoration :none;}
+#MainNav a:visited {color:#D98B32;}
+
+#MainNav a:hover   {color:#666666;}
+
+#MainNav a:active  {color:yellow;}
+
+#MainContent {
+background-color: #ffffff;
+font-family: Sans-serif;
+padding:20px;
+margin:10px 0px 10px 0px;
+}
+
+
+#center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
